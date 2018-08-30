@@ -1,0 +1,7 @@
+Welcome to the LaunchBox-Plugins wiki!
+
+### List of plugin(s):
+- SappPasGroot: That permits ot change all the folders of a platform by one shot.
+
+### Seel also the third-party applications:
+- [PackMyGame](https://github.com/daerlnaxe/Pack-My-Game) that permits to pack the game from the Launchbox db, with all images, video, music... 
