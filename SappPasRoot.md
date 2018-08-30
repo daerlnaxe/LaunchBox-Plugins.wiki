@@ -9,3 +9,7 @@
 
 ### Todo:
  - [ ] Reset last action
+
+![s01](https://github.com/daerlnaxe/LaunchBox-Plugins/blob/master/Screenshots/SappPasRoot%201.PNG)
+![s02](https://github.com/daerlnaxe/LaunchBox-Plugins/blob/master/Screenshots/SappPasRoot%202.PNG)
+![s03](https://github.com/daerlnaxe/LaunchBox-Plugins/blob/master/Screenshots/SappPasRoot%203.PNG)
