@@ -13,6 +13,9 @@ I made this plugin with a real wish to make the using very simple, buttons appea
 
 J'ai réalisé ce plugin avec un réel souhait de rendre son utilisation très simple, les boutons apparaissent et disparaissent en fonction des étapes. La liste des dossiers s'adapte au contenu le plus possible pour vous donner le plus d'information possibles sans vous ennuyer. J'espère que vous apprécierez. 
 
+### What it don't
+ - Delete, move or copy any files. You must do manually, i prefer.
+
 ### Languages currently supported:
  - English
  - Français.
