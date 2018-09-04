@@ -26,3 +26,4 @@ J'ai réalisé ce plugin avec un réel souhait de rendre son utilisation très s
 ![s01](https://github.com/daerlnaxe/LaunchBox-Plugins/blob/master/Screenshots/SappPasRoot%201.PNG)
 ![s02](https://github.com/daerlnaxe/LaunchBox-Plugins/blob/master/Screenshots/SappPasRoot%202.PNG)
 ![s03](https://github.com/daerlnaxe/LaunchBox-Plugins/blob/master/Screenshots/SappPasRoot%203.PNG)
+![s04](https://github.com/daerlnaxe/LaunchBox-Plugins/blob/master/Screenshots/SappPasRoot%206.PNG)
