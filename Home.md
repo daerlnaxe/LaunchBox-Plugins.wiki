@@ -1,6 +1,7 @@
 Welcome to the LaunchBox-Plugins wiki!
 
 ### List of plugin(s):
+- [CleanImages](): Scan images of a game, calcul md5 to find duplicates then ask to the user...
 - [SappPasRoot](https://github.com/daerlnaxe/LaunchBox-Plugins/wiki/SappPasRoot): That permits to change all the folders of a platform by one shot. Now: change also folders of existing games.
 
 ### Seel also the third-party application(s):
