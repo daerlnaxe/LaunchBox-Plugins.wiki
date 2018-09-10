@@ -1,5 +1,5 @@
 ### Description:
- - Scan images for a game, find duplicate then ask (see screenshot) to the user what to do.
+ - Scan images for a game, find duplicate then ask (see screenshot) to the user for what to do.
 
 
 ### How to use:
